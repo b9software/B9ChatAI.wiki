@@ -1,8 +1,20 @@
 <!-- Page title, main app and scheme playground link here -->
 
-<sup>[🇨🇳 中文](https://bb9z.feishu.cn/docx/WTmZdvBE7ovHUzxxSK5cQBIHnYd#SwWidyUSqoIMocxiUlncBspOnwd)</sup>
-
 B9ChatAI supports the utilization of URLs with the `b9chatai://` or `b9software.chat-ai://` prefix. These URLs can be used to interact with B9ChatAI and carry out particular tasks in other applications.
+
+## Work with Raycast
+
+By using [Raycast Quicklinks](https://manual.raycast.com/quicklinks), you can invoke B9ChatAI in this powerful productivity application to quickly switch to a specific conversation and send content quickly.
+
+![guide raycast-send](https://github.com/b9software/B9ChatAI/assets/513082/0769f0eb-38aa-4ba2-8820-711ecc9e3d88)
+
+In the conversation menu, you can copy the link used for Quicklink:
+
+![guide copy-intent-links](https://github.com/b9software/B9ChatAI/assets/513082/b487546a-43b5-47db-a64c-169c550db6c7)
+
+Simply paste the copied link when creating a Quicklink:
+
+![guide raycast-create-quicklink](https://github.com/b9software/B9ChatAI/assets/513082/01ee44d9-ee0b-4315-a06f-7d4ca812badc)
 
 ## Send Selected Text in Browsers
 
@@ -47,7 +59,7 @@ You can control B9ChatAI through the `open` command
 # Send "say hello from Terminal" to the default chat
 open "b9chatai://send?text=say%20hello%20from%20Terminal"
 
-# Send content to a chat with session ID 'demo'
+# Send content to a chat with conversation ID 'demo'
 open "b9chatai://send?id=demo&text=say%20hello%20from%20Terminal"
 ```
 
@@ -61,7 +73,7 @@ An app invocation link generally consists of the following three parts:
   <img alt="URL parts" src="https://user-images.githubusercontent.com/513082/232926270-20bd7379-7380-4008-881e-cfca8071404c.svg">
 </picture>
 
-* Scheme, which can be b9chatai:// or b9software.chat-ai://
+* Scheme, which can be `b9chatai://` or `b9software.chat-ai://`
 * Command: Tells the app which action to perform
 * Parameters: Contains several parameters
 
@@ -80,6 +92,6 @@ Supported from v0.2, currently supports two parameters
 
 ## Use SchemePlayground for debugging
 
-You can download this mini-program to debug link invocation
+You can download this helper program to debug link invocation
 
 [Download SchemePlayground.zip](https://github.com/b9software/B9ChatAI/files/11266371/SchemePlayground.zip)
